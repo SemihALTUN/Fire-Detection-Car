@@ -1,0 +1,10 @@
+spidev
+RPi.GPIO
+gpiozero
+RPLCD
+smbus2
+sounddevice
+numpy
+scipy
+SpeechRecognition
+twilio
