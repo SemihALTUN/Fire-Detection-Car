@@ -58,10 +58,8 @@ flowchart LR
    ```bash
    pip3 install -r requirements.txt
    ```
-3. `Fire_Detection_Car_Pi_Code.py` dosyasının başındaki Twilio bilgilerini doldurun (gerçek bilgilerinizi repoya göndermeyin).
+3. `Fire_Detection_Car_Pi_Code.py` dosyasının başındaki Twilio bilgilerini doldurun.
 4. Çalıştırın:
    ```bash
    python3 Fire-Detection_Car/Fire_Detection_Car_Pi_Code.py
    ```
-
-Sesli komut ve SMS için internet bağlantısı gerekir.
